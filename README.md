@@ -16,19 +16,23 @@ Here are some ideas to get you started:
 --
 # Hi, I'm Kingsley 👋
 
-**Junior Backend & DevOps Engineer** · Java · PHP/Symfony · Docker · Linux · Vienna, Austria
+**Junior Backend Engineer** · focused on **DevOps**, **Security** and **Distributed Systems** · Vienna, Austria
 
-I'm a Computer Science student at FH Technikum Wien (3rd semester) with an HTL background in Informatik.
-I build backend systems in Java and PHP — including a REST server written from scratch without frameworks — and I deploy what I build with Docker, CI/CD and my own Linux homelab.
+I'm a Computer Science student at FH Technikum Wien (3rd semester, specialization IT Security) with an HTL background in Informatik.
+I build backend systems in Java and PHP — including a REST server written from scratch without frameworks — and I care about what happens after the code: how it's deployed, how services talk to each other over the network, and how it's secured.
 
-**Right now:** strict layered architecture and SOLID in Java, JDBC/PostgreSQL, testing, and secure CI/CD pipelines.
+**Right now:** layered architecture and SOLID in Java, socket programming, hardening my own services, and secure CI/CD pipelines.
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🧠 LLM Gateway — team project (FH Technikum Wien)
+### 🧠 LLM Gateway — team project (FH Technikum Wien) · *MVP done, in active development*
 A gateway that sits between client apps and LLM providers and tracks usage and cost per model and provider. Built in **pure Java with no frameworks** by a team of four using Scrum and Human-Centered Design, with a real stakeholder.
+
+**Status:** MVP working: a request comes in, the gateway returns a simulated LLM response and records usage and cost metrics per model and provider. Next up: routing, fallback, authentication and a web frontend.
+
+**Status:** The MVP works end to end: a request comes in, the gateway returns a simulated LLM response and records usage and cost metrics in PostgreSQL. Next up: routing and fallback between providers, login, and a web frontend.
 
 **Tech:** Java 21 · JDK HttpServer · JDBC · PostgreSQL · Docker Compose · JUnit · Bruno · GitLab
 
@@ -90,7 +94,8 @@ My own small infrastructure for practicing Linux administration and deployment: 
 | **Data** | PostgreSQL, MySQL/MariaDB, JDBC, Doctrine ORM, SQL, ER modeling |
 | **Testing** | JUnit, Bruno (API/integration tests) |
 | **DevOps** | Docker, Docker Compose, GitHub Actions, GitLab, Nginx, Apache, Linux, Proxmox |
-| **Networking** | TCP/IP, routing, VLANs, NAT/PAT, ACLs, SSH, Wireshark, Cisco Packet Tracer |
+| **Networking & Distributed Systems** | TCP/IP, sockets, client–server protocols, routing, VLANs, NAT/PAT, ACLs, SSH, Wireshark |
+| **Security** | Authentication & authorization, CSRF protection, secure CI/CD, dependency & container scanning |
 | **Frontend** | HTML, CSS, JavaScript, Bootstrap, Vue |
 | **Other** | C++, Git, Scrum, Kanban |
 
