@@ -16,12 +16,12 @@ Here are some ideas to get you started:
 --
 # Hi, I'm Kingsley 👋
 
-**Junior Software Engineer** · focused on  **Backend**, **DevOps**, **Security** and **Distributed Systems** · Vienna, Austria
+**Junior Software Engineer** · Backend · DevOps · Security · Vienna, Austria
 
 I'm a Computer Science student at FH Technikum Wien (3rd semester, specialization IT Security) with an HTL background in Informatik.
-I build backend systems in Java and PHP — including a REST server written from scratch without frameworks — and I care about what happens after the code: how it's deployed, how services talk to each other over the network, and how it's secured.
+I build backend systems in Java and PHP — including a REST server written from scratch without frameworks — and systems-level software in C++ on Linux. I care about what happens after the code: how it's tested, deployed, how services talk over the network, and how they're secured.
 
-**Right now:** layered architecture and SOLID in Java, socket programming, hardening my own services, and secure CI/CD pipelines.
+**Right now:** SOLID and testing in Java, Linux systems programming in C++ (sockets, processes, threads), applied cryptography, and secure CI/CD pipelines.
 
 ---
 
@@ -81,7 +81,7 @@ My own small infrastructure for practicing Linux administration and deployment: 
 ---
 
 ## 🔨 Currently Building
-- **TW-Mailer:** a socket-based mail server in C++ (Distributed Systems), connected to my Java REST server, hardened as part of IT Security
+- **TW-Mailer:** a client–server mail system in C++ on Linux (Distributed Systems + IT Security). Own text protocol over TCP sockets, concurrent clients with `fork()` and threads, IPC and synchronization, LDAP login, Makefile build. Security part: password hashing, encrypted communication, and attacking and hardening my own server. Planned: connect it to my Java REST server.
 - **DevSecOps pipeline:** GitHub Actions with tests, SAST, dependency scanning and container scanning as a security gate before deployment
 
 ---
@@ -92,12 +92,13 @@ My own small infrastructure for practicing Linux administration and deployment: 
 |---|---|
 | **Backend** | Java, Spring Boot, PHP, Symfony, REST APIs, OOP, SOLID, layered architecture |
 | **Data** | PostgreSQL, MySQL/MariaDB, JDBC, Doctrine ORM, SQL, ER modeling |
-| **Testing** | JUnit, Bruno (API/integration tests) |
+| **Testing** | Unit tests (JUnit), API/integration tests (Bruno), security checks in CI |
 | **DevOps** | Docker, Docker Compose, GitHub Actions, GitLab, Nginx, Apache, Linux, Proxmox |
-| **Networking & Distributed Systems** | TCP/IP, sockets, client–server protocols, routing, VLANs, NAT/PAT, ACLs, SSH, Wireshark |
-| **Security** | Authentication & authorization, CSRF protection, secure CI/CD, dependency & container scanning |
+| **Systems & Distributed** | C++, Linux systems programming, TCP sockets, `fork()`, threads, IPC, Makefile, client–server protocols |
+| **Networking** | TCP/IP, routing, VLANs, NAT/PAT, ACLs, SSH, LDAP, Wireshark |
+| **Security** | Cryptography & hashing, network security, authentication & authorization, CSRF protection, secure CI/CD, dependency & container scanning |
 | **Frontend** | HTML, CSS, JavaScript, Bootstrap, Vue |
-| **Other** | C++, Git, Scrum, Kanban |
+| **Other** | Git, Scrum, Kanban |
 
 ---
 
@@ -105,15 +106,15 @@ My own small infrastructure for practicing Linux administration and deployment: 
 - **FH Technikum Wien:** Bachelor Informatik (since 2026, currently 3rd semester; semesters 1–2 credited from HTL), specialization IT Security
 - **CodeFactory Wien:** Backend Web Development (01/2026 – 05/2026): PHP, Symfony, MySQL, REST, Scrum
 - **HTL Wien West:** Informatik (2020 – 2025)
-
 <!--
 ## 📜 Certifications
 - Oracle Cloud Infrastructure 2025 Foundations Associate
 - Oracle Cloud Infrastructure 2025 AI Foundations Associate
 - Oracle Data Platform 2025 Foundations Associate
 -->
+---
 
 ## 📫 Contact
-Open to junior **Backend**, **DevOps** and **Systems** roles in Vienna.
+Open to junior **Software Engineering**, **Backend**, **DevOps / DevSecOps** and **Security** roles in Vienna.
 
 [LinkedIn](https://www.linkedin.com/in/kingsley-debrah-8902822b9) · [Portfolio](https://debz-cpu.github.io/Portfolio/) · Kingsleydebrah98@gmail.com
