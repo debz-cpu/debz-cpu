@@ -13,474 +13,102 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
----
+--
 # Hi, I'm Kingsley 👋
 
-### Junior Software Engineer | Backend (Java/Spring Boot, PHP/Symfony) • DevOps • IT Security
+**Junior Backend & DevOps Engineer** · Java · PHP/Symfony · Docker · Linux · Vienna, Austria
 
-I'm an Informatics graduate and Computer Science student based in Vienna, Austria, focused on backend engineering, DevOps, networking and IT security.
+I'm a Computer Science student at FH Technikum Wien (3rd semester) with an HTL background in Informatik.
+I build backend systems in Java and PHP — including a REST server written from scratch without frameworks — and I deploy what I build with Docker, CI/CD and my own Linux homelab.
 
-I build and deploy backend systems while developing a deeper understanding of the infrastructure, networking and security behind them. My backend work spans PHP/Symfony and, more recently, Java/Spring Boot — including a full CRUD REST API built from scratch with layered architecture, DTOs, and centralized exception handling.
-
-My current focus is:
-
-* Backend engineering with PHP/Symfony and java/spring Boot
-* Java and Spring Boot development
-* REST API design and authentication
-* SQL and relational database design
-* Docker and containerized applications
-* CI/CD with GitHub Actions
-* Linux and system administration
-* Networking and infrastructure
-* Raspberry Pi homelab development
-* Cloud technologies
-* DevSecOps and application security
+**Right now:** strict layered architecture and SOLID in Java, JDBC/PostgreSQL, testing, and secure CI/CD pipelines.
 
 ---
 
-## 🧠 Technical Stack
+## 🚀 Featured Projects
 
-### Backend
+### 🧠 LLM Gateway — team project (FH Technikum Wien)
+A gateway that sits between client apps and LLM providers and tracks usage and cost per model and provider. Built in **pure Java with no frameworks** by a team of four using Scrum and Human-Centered Design, with a real stakeholder.
 
-* PHP
-* Symfony
-* Node.js
-* JavaScript
-* Java
-* Spring Boot
-* REST APIs
-* OOP
-* MVC
-* Dependency Injection
-* Authentication & Authorization
+**Tech:** Java 21 · JDK HttpServer · JDBC · PostgreSQL · Docker Compose · JUnit · Bruno · GitLab
 
-### Frontend
+**My part:**
+- Database connection layer and Docker Compose setup for PostgreSQL
+- **Alias** entity end to end: table, repository (interface + JDBC implementation), service, DTO, controller, routes
+- Owner of the **Provider** entity
+- Strict layering (Presentation → Business → Data, no skipping layers) and a shared exception design that maps business errors to 400 / 401 / 404 / 409
+- Unit tests (JUnit) and integration tests (Bruno collection)
+- Rotating Scrum roles, including Product Owner
 
-* HTML
-* CSS
-* JavaScript
-* Bootstrap
-* Vue
+> Code lives in the private FH GitLab — happy to walk through it in an interview.
 
-### Databases
+### ⚙️ Java REST Server from Scratch
+My own HTTP/REST server on top of the JDK `HttpServer`, built step by step to understand what frameworks like Spring do under the hood: routing, request/response handling, JSON, and a layered Todo API.
 
-* MySQL
-* MariaDB
-* SQL
-* MongoDB
-* Relational Database Design
-* ER Modeling
+**Tech:** Java · Maven · Docker · PostgreSQL
+🔗 [java-rest-server-from-scratch](https://github.com/debz-cpu/java-rest-server-from-scratch)
 
-### DevOps
+### 🗂️ Task API — Spring Boot
+A layered CRUD REST API. Same architecture as the server above, but on Spring Boot.
 
-* Docker
-* Docker Compose
-* GitHub Actions
-* Nginx
-* Apache
-* Linux
-* Git
-* GitHub
+- DTOs separate the client contract from the domain model (clients can't set server-controlled fields)
+- Centralized error handling with `@RestControllerAdvice`
+- Correct REST semantics: `201 Created` + `Location`, `204 No Content`
+- Multi-stage Dockerfile for a small production image
 
-### Networking & Systems
+**Tech:** Java · Spring Boot · Maven · Docker
+🔗 [task-api](https://github.com/debz-cpu/task-api)
 
-* TCP/IP
-* VLANs
-* NAT/PAT
-* Routing
-* ACLs
-* SSH
-* Wireshark
-* Cisco Packet Tracer
-* Linux
-* Windows Server
-* Active Directory
-* Entra ID
-* Entra Connect
+### 🐾 Pet Adoption Platform — team project
+Full-stack Symfony application built in a Scrum team with pull requests and code reviews.
 
+- REST API, authentication and authorization
+- Doctrine ORM + MySQL
+- Dockerized environment, CI/CD with GitHub Actions, Traefik
 
-### Infrastructure & Homelab
+**Tech:** PHP · Symfony · Doctrine · MySQL · Docker · GitHub Actions
+🔗 [Live demo](https://petcenter.gastonlevy.com/)
 
-* Raspberry Pi
-* Linux administration
-* SSH
-* Docker
-* Docker Compose
-* Network configuration
-* Self-hosted applications
-* Reverse proxy concepts
-* Service deployment
+### 🖥️ Raspberry Pi Homelab
+My own small infrastructure for practicing Linux administration and deployment: apps go from local development → Git → Docker image → Docker Compose on the Pi → Nginx reverse proxy.
 
-### Cloud
-
-* Oracle Cloud Infrastructure
-* Cloud Foundations
-
-### Security
-
-* Secure authentication
-* Authorization
-* CSRF protection
-* Network security fundamentals
-* Application security
-* DevSecOps
-* Threat modeling
-* Security testing
+**Tech:** Raspberry Pi · Linux · SSH · Docker Compose · Nginx
 
 ---
 
-# 🚀 Featured Projects
-
-### 🗂️ Task API — Spring Boot REST API
-A layered CRUD REST API built with Spring Boot, applying the same architectural principles I first learned in Symfony (Controller → Service → layered separation of concerns) to the Java ecosystem.
-
-**Technologies:**
-Java • Spring Boot • Maven • Docker
-
-**Highlights:**
-- Full CRUD REST API (GET, POST, PUT, DELETE) with a layered Controller-Service architecture
-- DTOs to separate client-facing request contracts from internal domain models, preventing clients from setting server-controlled fields
-- Centralized exception handling (`@RestControllerAdvice`) for consistent HTTP error responses
-- Correct REST conventions: `201 Created` with `Location` header, `204 No Content`, path variables, JSON request/response bodies
-- Multi-stage Dockerfile for a minimal, production-ready image
-
-🔗 Repo: https://github.com/debz-cpu/task-api
-
-## 🏦 Java Banking System CLI
-
-Console-based banking application built to practice core Java and OOP fundamentals, moving from a PHP/Symfony background into the JVM ecosystem.
-
-**Technologies:**
-
-Java • Maven • OOP • Git
-
-Highlights:
-
-* Encapsulated account logic (deposit, withdraw, balance) via OOP
-* Input validation and control flow (do-while menu loop)
-* Designed class structure and logic flow before implementation
-* Version-controlled with feature branches and Git workflow
-
-🔗 Repo: https://github.com/debz-cpu/java-banking-system-cli
----
-
-## 🔐 DevSecOps Pipeline
-
-A security-focused CI/CD project demonstrating how application security can be integrated into the software delivery lifecycle.
-
-**Technologies:**
-
-GitHub Actions • Docker • SAST • Dependency Scanning • Container Security • Security Gates
-
-Planned architecture:
-
-```text
-Git Push
-   ↓
-GitHub Actions
-   ↓
-Tests
-   ↓
-Code Quality
-   ↓
-SAST
-   ↓
-Dependency Scan
-   ↓
-Docker Build
-   ↓
-Container Scan
-   ↓
-Security Gate
-   ↓
-Deployment
-```
-
-The project focuses on integrating automated security controls into CI/CD rather than treating security as a final deployment step.
+## 🔨 Currently Building
+- **TW-Mailer:** a socket-based mail server in C++ (Distributed Systems), connected to my Java REST server, hardened as part of IT Security
+- **DevSecOps pipeline:** GitHub Actions with tests, SAST, dependency scanning and container scanning as a security gate before deployment
 
 ---
 
-## 🖥️ Raspberry Pi Homelab
+## 🧰 Tech Stack
 
-A personal infrastructure lab built around a Raspberry Pi for learning Linux administration, networking, Docker and self-hosted application deployment.
-
-**Technologies:**
-
-Raspberry Pi • Linux • SSH • Docker • Docker Compose • Nginx • Networking
-
-The homelab is used to:
-
-* Deploy and host applications
-* Practice Linux system administration
-* Run Docker containers
-* Configure network services
-* Practice SSH and remote administration
-* Experiment with reverse proxies
-* Learn secure service exposure
-* Monitor and troubleshoot applications
-* Experiment with networking and infrastructure
-
-The goal is to gradually evolve the Raspberry Pi into a small personal infrastructure environment for testing DevOps and security concepts.
+| Area | Tools |
+|---|---|
+| **Backend** | Java, Spring Boot, PHP, Symfony, REST APIs, OOP, SOLID, layered architecture |
+| **Data** | PostgreSQL, MySQL/MariaDB, JDBC, Doctrine ORM, SQL, ER modeling |
+| **Testing** | JUnit, Bruno (API/integration tests) |
+| **DevOps** | Docker, Docker Compose, GitHub Actions, GitLab, Nginx, Apache, Linux, Proxmox |
+| **Networking** | TCP/IP, routing, VLANs, NAT/PAT, ACLs, SSH, Wireshark, Cisco Packet Tracer |
+| **Frontend** | HTML, CSS, JavaScript, Bootstrap, Vue |
+| **Other** | C++, Git, Scrum, Kanban |
 
 ---
 
-## 🚀 Sandbox Application — Raspberry Pi Deployment
-
-A backend/application project deployed to my Raspberry Pi homelab rather than only running locally.
-
-**Technologies:**
-
-Docker • Linux • Raspberry Pi • Git • Docker Compose • Nginx
-
-The project demonstrates the transition from local application development to self-hosted deployment.
-
-Development workflow:
-
-```text
-Local Development
-       ↓
-Git
-       ↓
-Application Build
-       ↓
-Docker
-       ↓
-Raspberry Pi
-       ↓
-Docker Compose
-       ↓
-Nginx
-       ↓
-Running Application
-```
-
-This project is part of my ongoing effort to understand the complete lifecycle of an application:
-
-**Development → Containerization → Deployment → Networking → Infrastructure → Security**
-
----
-
-## 🐾 Pet Adoption Platform
-
-Full-stack team application developed with Symfony and PHP.
-
-**Technologies:**
-
-PHP • Symfony • Doctrine ORM • MySQL • Docker • GitHub Actions • Traefik
-
-Highlights:
-
-* REST API development
-* Authentication and authorization
-* Database-driven business logic
-* Doctrine ORM
-* MySQL
-* Dockerized development environment
-* CI/CD pipeline
-* Team-based Git workflow
-* Pull requests and code reviews
-* Scrum development
-
-🔗 Live Demo: https://petcenter.gastonlevy.com/
-
----
-
-## 👥 User Management API
-
-Full-stack CRUD application using Symfony and Vanilla JavaScript.
-
-**Technologies:**
-
-PHP • Symfony • Doctrine • MySQL • JavaScript • Fetch API
-
-Highlights:
-
-* RESTful API architecture
-* CRUD operations
-* Authentication
-* Asynchronous client-server communication
-* Fetch API
-* Dynamic DOM rendering
-* MySQL database integration
-* MVC architecture
-
----
-
-## 🎟️ Big Events Vienna
-
-Event management platform developed with Symfony.
-
-**Technologies:**
-
-Symfony • PHP • Doctrine ORM • MariaDB • Bootstrap
-
-Highlights:
-
-* CRUD functionality
-* Search and filtering
-* Form validation
-* CSRF protection
-* Doctrine migrations
-* QueryBuilder
-* Relational database design
-* MVC architecture
-
----
-
-# 🏠 Homelab Architecture
-
-My Raspberry Pi is becoming a practical environment for learning infrastructure and DevOps.
-
-```text
-                         INTERNET
-                             │
-                             │
-                       Home Router
-                             │
-                             │
-                      Raspberry Pi
-                             │
-              ┌──────────────┴──────────────┐
-              │                             │
-          Nginx / Proxy                 Docker
-              │                             │
-              │                    ┌────────┴────────┐
-              │                    │                 │
-              │                 Sandbox          Other Apps
-              │
-              └────────────── Application Access
-```
-
-The homelab allows me to experiment with:
-
-* Linux
-* Networking
-* Docker
-* Reverse proxies
-* Application deployment
-* Remote administration
-* Infrastructure security
-* Monitoring
-* Service isolation
-
----
-
-# 🔐 Current DevSecOps Learning
-
-I'm expanding from backend development into DevOps and DevSecOps.
-
-### DevOps
-
-* Docker
-* Docker Compose
-* GitHub Actions
-* CI/CD
-* Nginx
-* Linux
-
-
-### DevSecOps
-
-* Secure CI/CD pipelines
-* Dependency scanning
-* Container security
-* Infrastructure security
-
-
-### Networking
-
-* TCP/IP
-* VLANs
-* Routing
-* NAT/PAT
-* ACLs
-* Network monitoring
-* Wireshark
-* Linux networking
-
----
-
-# 🎓 Education
-
-### FH Technikum Wien
-
-**Bachelor Informatik / Computer Science**
-
-Starting 2026
-
-Focus areas:
-
-* Software Engineering
-* Backend Development
-* Databases
-* Networks
-* Systems
-* IT Security
-* DevOps
-
-### HTL Wien West
-
-**Informatik**
-
-2020 – 2025/2026
-
-Focus areas:
-
-* Programming
-* Software Engineering
-* Databases
-* Networking
-* Distributed Systems
-* System Administration
-
-### CodeFactory Wien
-
-**Backend Web Development**
-
-01/2026 – 05/2026
-
-Focus areas:
-
-* PHP
-* Symfony
-* MySQL
-* REST APIs
-* MVC
-* Object-Oriented Programming
-* Scrum
-* Kanban
-
----
-
-# 📜 Certifications
-
-* Oracle Cloud Infrastructure 2025 Foundations Associate
-* Oracle Data Platform 2025 Foundations Associate
-* Oracle Cloud Infrastructure 2025 AI Foundations Associate
-
----
-
-# 🌍 About Me
-
-📍 Vienna, Austria
-
-💼 Open to Junior:
-
-* Backend Developer
-* Software Engineer
-* DevOps Engineer
-* DevSecOps Engineer
-* IT Infrastructure
-* Network / Systems Engineer
-
-I'm particularly interested in building reliable systems and understanding the complete path from:
-
-**Code → Application → Container → Pipeline → Infrastructure → Security**
-
----
-
-# 📫 Contact
-
-* LinkedIn: https://www.linkedin.com/in/kingsley-debrah-8902822b9
-* Portfolio: https://debz-cpu.github.io/Portfolio/
-* Email: [Kingsleydebrah98@gmail.com](mailto:Kingsleydebrah98@gmail.com)
+## 🎓 Education
+- **FH Technikum Wien:** Bachelor Informatik (since 2026, currently 3rd semester; semesters 1–2 credited from HTL), specialization IT Security
+- **CodeFactory Wien:** Backend Web Development (01/2026 – 05/2026): PHP, Symfony, MySQL, REST, Scrum
+- **HTL Wien West:** Informatik (2020 – 2025)
+
+<!--
+## 📜 Certifications
+- Oracle Cloud Infrastructure 2025 Foundations Associate
+- Oracle Cloud Infrastructure 2025 AI Foundations Associate
+- Oracle Data Platform 2025 Foundations Associate
+-->
+
+## 📫 Contact
+Open to junior **Backend**, **DevOps** and **Systems** roles in Vienna.
+
+[LinkedIn](https://www.linkedin.com/in/kingsley-debrah-8902822b9) · [Portfolio](https://debz-cpu.github.io/Portfolio/) · Kingsleydebrah98@gmail.com
