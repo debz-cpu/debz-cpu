@@ -16,7 +16,7 @@ Here are some ideas to get you started:
 --
 # Hi, I'm Kingsley 👋
 
-**Junior Backend Engineer** · focused on **DevOps**, **Security** and **Distributed Systems** · Vienna, Austria
+**Junior Software Engineer** · focused on  **Backend**, **DevOps**, **Security** and **Distributed Systems** · Vienna, Austria
 
 I'm a Computer Science student at FH Technikum Wien (3rd semester, specialization IT Security) with an HTL background in Informatik.
 I build backend systems in Java and PHP — including a REST server written from scratch without frameworks — and I care about what happens after the code: how it's deployed, how services talk to each other over the network, and how it's secured.
